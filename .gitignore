@@ -1,0 +1,107 @@
+
+# ==========================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# API KEYS, SECRETS & CREDENTIALS
+# ==========================================
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# ==========================================
+# PYTHON CACHE & COMPILED FILES
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# PYTHON BUILD & DISTRIBUTION
+# ==========================================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# ==========================================
+# IDE SETTINGS
+# ==========================================
+.idea/
+.vscode/
+.cursor/
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# TESTING & CODE QUALITY
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# LANGCHAIN & LANGGRAPH
+# ==========================================
+.langgraph_api/
+.langgraph/
+.langsmith/
+langgraph_checkpoint*.db
+
+# ==========================================
+# LOCAL DATABASES & VECTOR STORES
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+faiss_index/
+vector_store/
+
+# ==========================================
+# MACHINE LEARNING ARTIFACTS
+# ==========================================
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+*.safetensors
+checkpoints/
+wandb/
+mlruns/
+
+# ==========================================
+# LOGS & TEMPORARY OUTPUTS
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
+outputs/
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
